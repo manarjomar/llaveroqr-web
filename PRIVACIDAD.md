@@ -1,6 +1,6 @@
 # Política de privacidad de Llavero QR
 
-*Última actualización: 28 de noviembre de 2026*
+*Última actualización: 5 de diciembre de 2026*
 
 > En pocas palabras: Llavero QR no tiene cuentas, ni servidor, ni publicidad, ni analíticas, y no usa internet. No recoge ni comparte ningún dato. Tus códigos se quedan en tu móvil.
 
@@ -33,6 +33,10 @@ Para leer códigos desde capturas o fotos, o para poner un logo en el centro de 
 ## Escudo, NFC y huella
 
 El escudo que revisa los enlaces antes de abrirlos funciona dentro del móvil y sin conexión: solo analiza el texto del código y no consulta ningún servicio externo. El permiso de NFC se usa únicamente para poner en pausa el pago sin contacto mientras enseñas un código a pantalla completa, si activas esa opción; la app no lee tarjetas ni etiquetas. La caja fuerte usa la huella, la cara o el bloqueo de pantalla mediante el sistema Android: la app solo recibe un «sí» o un «no» y nunca ve ni guarda tus datos biométricos.
+
+## Copias de seguridad
+
+Las copias se guardan cifradas con la contraseña que tú eliges en la carpeta Documentos › ArjonaApps › LlaveroQR de tu móvil. Si activas la copia en Google Drive (u otro servicio), la app escribe la copia cifrada en el archivo que tú eliges y es la app de ese servicio quien la sube; Llavero QR no se conecta a internet y nadie sin tu contraseña puede leerla. La contraseña se guarda en tu móvil protegida por el sistema Android. El permiso de inicio del móvil solo sirve para volver a programar las copias automáticas tras reiniciarlo.
 
 ## Importar y exportar
 

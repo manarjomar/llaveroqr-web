@@ -1,6 +1,6 @@
 # QR Keyring privacy policy
 
-*Last updated: 28 November 2026*
+*Last updated: 5 December 2026*
 
 > In short: QR Keyring has no accounts, no servers, no ads, no analytics and doesn't use the internet. It doesn't collect or share any data. Your codes stay on your phone.
 
@@ -33,6 +33,10 @@ To scan codes from screenshots or photos, or to put a logo in the centre of a co
 ## Shield, NFC and fingerprint
 
 The shield that checks links before opening them runs on your phone, offline: it only analyses the text in the code and doesn't contact any external service. The NFC permission is used only to pause contactless payment while you show a code full screen, if you turn that option on; the app doesn't read cards or tags. The vault uses your fingerprint, face or screen lock through Android: the app only receives a "yes" or "no" and never sees or stores your biometric data.
+
+## Backups
+
+Backups are saved encrypted with a password you choose, in the Documents › ArjonaApps › LlaveroQR folder on your phone. If you turn on the Google Drive backup (or another service), the app writes the encrypted backup to the file you choose and that service's app uploads it; QR Keyring doesn't connect to the internet and nobody without your password can read it. The password is stored on your phone, protected by Android. The start-up permission is only used to reschedule automatic backups after a restart.
 
 ## Import and export
 
